@@ -150,7 +150,7 @@ The following cases describe the expected behavior. Run each case in the program
 **Test result note:** The expected results above are test cases to execute. After running them, update this section with the actual result (Pass/Fail) observed on your machine. Do not report a test as passed unless you have run it.
 
 ## Author Details
-- GitHub Username: `YOUR_GITHUB_USERNAME`
-- Email: `YOUR_EMAIL_ADDRESS`
+- GitHub Username: `RaoAtif007`
+- Email: `atifdilshad007@gmail.com`
 
 Replace the placeholders with your own GitHub username and email before submitting. Do not publish an email address unless you are comfortable making it public.
